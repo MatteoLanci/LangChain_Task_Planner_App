@@ -64,7 +64,7 @@ An AI-powered task management application built with LangChain and Streamlit. Ch
 
 1. **Navigate to the app directory**
    ```bash
-   cd 07_app
+   cd <your_path>
    ```
 
 2. **Run the Streamlit app**
